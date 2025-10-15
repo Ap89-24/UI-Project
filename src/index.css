@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: ama;
+    src: url(assets/amazon-ember/Amazon\ Ember.ttf);
+}
+
+#right::-webkit-scrollbar{
+    display: none;
+}
